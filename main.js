@@ -706,7 +706,7 @@ async function main() {
     } catch (err) {}
 
     const url = new URL(
-        params.get("url") || "3283_edit.splat",
+        params.get("url") || "PH_1fps.splat",
         "https://huggingface.co/dangggngo/splat_test/resolve/main/",
     );
     const req = await fetch(url, {
